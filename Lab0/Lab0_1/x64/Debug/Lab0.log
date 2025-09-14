@@ -1,0 +1,5 @@
+﻿  Lab0_1.c
+C:\MyCProjects\Лабораторная работа_1\Lab0\Lab0_1.c(5,2): warning C4013: puts: нет определения; предполагается "extern" с возвратом типа "int"
+C:\MyCProjects\Лабораторная работа_1\Lab0\Lab0_1.c(6,2): warning C4098: main: функция типа "void", возвращающая значение
+C:\MyCProjects\Лабораторная работа_1\Lab0\Lab0_1.c(7,2): warning C4013: getchar: нет определения; предполагается "extern" с возвратом типа "int"
+  Lab0.vcxproj -> C:\MyCProjects\Лабораторная работа_1\Lab0\x64\Debug\Lab0_1.exe

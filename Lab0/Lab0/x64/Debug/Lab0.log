@@ -1,0 +1,2 @@
+﻿Lab0_2.obj : error LNK2005: main уже определен в Lab0_1.obj
+C:\MyCProjects\Lab0\x64\Debug\Lab0.exe : fatal error LNK1169: обнаружен многократно определенный символ - один или более
