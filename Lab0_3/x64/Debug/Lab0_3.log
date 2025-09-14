@@ -1,0 +1,4 @@
+﻿  Lab0_3.c
+C:\MyCProjects\Лабораторная работа_1\Lab0_3\Lab0_3.c(5,2): warning C4013: puts: нет определения; предполагается "extern" с возвратом типа "int"
+C:\MyCProjects\Лабораторная работа_1\Lab0_3\Lab0_3.c(12,2): warning C4013: getchar: нет определения; предполагается "extern" с возвратом типа "int"
+  Lab0_3.vcxproj -> C:\MyCProjects\Лабораторная работа_1\Lab0\x64\Debug\Lab0_3.exe
